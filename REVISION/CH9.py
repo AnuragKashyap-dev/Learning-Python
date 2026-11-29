@@ -125,25 +125,33 @@
 
 # 19. Add a new sentence to an existing file without removing its previous content.
 
-with open("put.txt","a") as filee:
-    filee.write("\n"+"hello world")
+# with open("put.txt","a") as filee:
+#     filee.write("\n"+"hello world")
 
-# 20. Write "Python is easy" to a file using the with open() statement.
+# # 20. Write "Python is easy" to a file using the with open() statement.
 
-with open("python.txt","w") as file:
-    file.write("python is best")
+# with open("python.txt","w") as file:
+#     file.write("python is best")
     
-# 21. Read a file using with open() and print its contents.
+# # 21. Read a file using with open() and print its contents.
 
-with open("open.txt","r") as filee:
-  content = filee.read()
-  print("content")
+# with open("open.txt","r") as filee:
+#   content = filee.read()
+#   print("content")
 
 # 22. Read a file line-by-line using with open() and a loop.
 
-with open(10.txt) as ffile:
-
+# with open("10.txt","r") as filee:
+#     line = filee.readline()
+#     while line:
+#         print(line.strip())
+#         line = filee.readline()
+   
 # 23. Count the number of words in a file using with open().
+
+with open("10.txt","r") as file:
+    word = file.read()
+    # print(count(int(word)))
 
 # 24. Create a file containing several numbers. Read them and calculate their sum.
 
@@ -160,4 +168,11 @@ with open(10.txt) as ffile:
 
 # 29. Take a sentence from the user and append it to a file. Then read the complete file and display it.
 
-# 30. Create a simple student record file where the user can repeatedly enter names and marks, save them using append mode, and finally read and display all records.
+# 30. Create a simple student record file where the user can repeatedly enter names and marks,
+#  save them using append mode, and finally read and display all records.
+
+with open("student record","a") as fillee:
+    name = input("enter the name:- ")
+    marks = int(input("enter the marks:- "))
+    file.write({name},{marks})
+    print(fillee.read)
